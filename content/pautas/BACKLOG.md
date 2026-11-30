@@ -34,11 +34,11 @@ Regras: verificar fonte antes de escrever; marcar `[x]` quando virar JSON em `co
 - [ ] Pinhão: curiosidades e receitas por região
 
 ## Negócios — aprovação
-- [x] Cooperativas: por que o Paraná é líder → `2026-11-13_cooperativas-do-parana.json` (status revisao, aguardando o Marcelão)
-- [x] O Paraná no agro: o que o estado mais produz → `2026-11-27_o-que-o-parana-mais-produz.json` (status revisao, aguardando o Marcelão)
+- [x] Cooperativas: por que o Paraná é líder → `2026-11-13_cooperativas-do-parana.json` (aprovado pelo Marcelão em 30/11; publicação bloqueada: sem token/rede/repo de mídia)
+- [x] O Paraná no agro: o que o estado mais produz → `2026-11-27_o-que-o-parana-mais-produz.json` (aprovado pelo Marcelão em 30/11; publicação bloqueada: sem token/rede/repo de mídia)
 
 ## Notícia / política — aprovação
-- [x] Notícia da semana (16/11): exportações de jan–out/2026 → `2026-11-16_exportacoes-do-parana.json` (status revisao, aguardando o Marcelão)
-- [x] Notícia da semana (23/11): desemprego no PR cai a 3%, menor da série (IBGE, 3º tri/2026) → `2026-11-23_desemprego-recorde-parana.json` (status revisao, aguardando o Marcelão)
+- [x] Notícia da semana (16/11): exportações de jan–out/2026 → `2026-11-16_exportacoes-do-parana.json` (aprovado pelo Marcelão em 30/11; publicação bloqueada: sem token/rede/repo de mídia)
+- [x] Notícia da semana (23/11): desemprego no PR cai a 3%, menor da série (IBGE, 3º tri/2026) → `2026-11-23_desemprego-recorde-parana.json` (aprovado pelo Marcelão em 30/11; publicação bloqueada: sem token/rede/repo de mídia)
 - [ ] Resumo semanal: 3 notícias que importam pro Paraná (fontes: AEN, ALEP, TCE-PR)
 - [ ] Ideias apuradas na AEN (09–13/11, conferir números na página antes de usar): PIB do PR 2024 (4ª economia); Portos do Paraná recorde em outubro; Sanepar 82 mil famílias com esgoto em 2026; El Niño e chuva acima da média até março (Simepar)
