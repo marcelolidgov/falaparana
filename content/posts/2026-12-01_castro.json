@@ -1,0 +1,77 @@
+{
+  "slug": "2026-12-01_castro",
+  "data_publicacao": "2026-12-01T11:30:00-03:00",
+  "editoria": "cultura",
+  "formato": "carrossel",
+  "status": "pronto",
+  "objetivo": "compartilhamentos ('manda pra quem é de Castro') e salvamentos (fatos da cidade); série Cidade da Semana",
+  "fontes": [
+    "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/castro.pdf",
+    "https://www.adapar.pr.gov.br/Noticia/Agroleite-2025-mostra-forca-do-Parana-na-producao-de-laticinios",
+    "https://www.parana.pr.gov.br/Audio/Imigracao-e-tropeirismo-programa-Visite-Parana-mostra-historia-e-os-encantos-de-Castro",
+    "https://en.wikipedia.org/wiki/Castrolanda"
+  ],
+  "legenda": "Já foi capital do Paraná por três meses e hoje é a Capital Nacional do Leite. 🥛\n\nCidade da Semana: Castro, nos Campos Gerais. Nasceu como Pouso do Iapó, parada dos tropeiros no Caminho de Sorocaba, e ganhou o nome em homenagem a um ministro português, Martinho de Melo e Castro. Virou cidade em 1857 e, em 1894, foi capital interina do estado enquanto Curitiba estava tomada pelos revoltosos.\n\nEm 1951 chegaram os imigrantes holandeses e fundaram a Castrolanda. Hoje o município produz cerca de 484 milhões de litros de leite por ano, e cada vaca dá em média 8,4 mil litros, quase quatro vezes a média do Brasil.\n\nArrasta pro lado 👉 e salva pra próxima viagem pelos Campos Gerais.\n\nManda pra quem é de Castro ou pra quem não vive sem um copo de leite.\n\nE você, qual cidade quer ver na próxima Cidade da Semana? Conta aqui 👇",
+  "hashtags": [
+    "#castro",
+    "#camposgerais",
+    "#capitaldoleite",
+    "#cidadedasemana",
+    "#falaparana"
+  ],
+  "slides": [
+    {
+      "tipo": "capa",
+      "etiqueta": "Cidade da Semana",
+      "titulo": "A cidade que já foi *capital* do Paraná",
+      "subtitulo": "Tropeiros, holandeses e muito leite: Castro em 7 fatos."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "01",
+      "ponto": "Pouso de *tropeiro*",
+      "texto": "Castro começou como parada dos tropeiros no Caminho de Sorocaba a Viamão. O primeiro nome era Pouso do Iapó, por causa do rio que passa ali."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "02",
+      "ponto": "Nome de *ministro*",
+      "texto": "Quando virou vila, ganhou o nome de Vila Nova de Castro, em homenagem a Martinho de Melo e Castro, ministro de Portugal. Virou cidade em 1857."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "03",
+      "ponto": "Já foi *capital*",
+      "texto": "Em 1894, com Curitiba nas mãos dos revoltosos, Castro foi a capital interina do Paraná, de 18 de janeiro a 18 de abril."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "04",
+      "ponto": "Chegam os *holandeses*",
+      "texto": "Em novembro de 1951, imigrantes holandeses fundaram a colônia Castrolanda. Em 1952, um navio saiu de Roterdã com mais 50 famílias e 61 vacas."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "05",
+      "ponto": "Moinho *holandês*",
+      "texto": "Nos 50 anos da colônia, em 2001, a Castrolanda ganhou uma réplica de moinho holandês. Do lado, um museu numa típica casa rural dos Países Baixos."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "06",
+      "ponto": "Capital do *leite*",
+      "texto": "Castro é a Capital Nacional do Leite por lei federal e a maior bacia leiteira do país: cerca de 484 milhões de litros por ano."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "07",
+      "ponto": "Vaca *campeã*",
+      "texto": "Cada vaca ordenhada em Castro dá em média 8,4 mil litros por ano. A média do Brasil é 2,2 mil. E a cidade recebe a Agroleite, feira organizada pela Castrolanda."
+    },
+    {
+      "tipo": "fechamento",
+      "titulo": "Já tomou leite de Castro?",
+      "pergunta": "qual cidade vem na próxima Cidade da Semana?"
+    }
+  ]
+}

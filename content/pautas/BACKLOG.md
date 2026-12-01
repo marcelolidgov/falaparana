@@ -25,7 +25,8 @@ Regras: verificar fonte antes de escrever; marcar `[x]` quando virar JSON em `co
 ## Cidade da Semana — automática (cultura)
 - [x] Morretes → `2026-11-17_morretes.json` (artes prontas; publicação bloqueada: sem token/rede/repo de mídia)
 - [x] Prudentópolis → `2026-11-24_prudentopolis.json` (artes prontas; publicação bloqueada: sem token/rede/repo de mídia)
-- [ ] Castro · [ ] Lapa · [ ] Foz do Iguaçu · [ ] Maringá · [ ] Londrina
+- [x] Castro → `2026-12-01_castro.json` (artes prontas; publicação bloqueada: sem token/rede/repo de mídia)
+- [ ] Lapa · [ ] Foz do Iguaçu · [ ] Maringá · [ ] Londrina
 - [ ] Guarapuava · [ ] Ponta Grossa · [ ] Cascavel · [ ] União da Vitória · [ ] Antonina · [ ] Tibagi
 
 ## Cultura / natureza — automática
