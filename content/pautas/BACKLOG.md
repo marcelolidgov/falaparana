@@ -10,7 +10,7 @@ Regras: verificar fonte antes de escrever; marcar `[x]` quando virar JSON em `co
 
 ## História ("Você sabia?") — automática
 - [ ] O caminho das tropas: como o tropeirismo criou cidades nos Campos Gerais
-- [ ] Erva-mate: a planta que pagou a emancipação do Paraná
+- [x] Erva-mate: a folha que fez o Paraná (indígenas → engenhos → emancipação → bandeira → 85,8% da extração nacional) → `2026-12-03_erva-mate-a-folha-que-fez-o-parana.json` (artes prontas; publicação bloqueada: sem token/rede/repo de mídia)
 - [x] Paranaguá, a cidade mais antiga do estado (vila em 1648) → `2026-11-26_paranagua-cidade-mais-antiga.json` (artes prontas; publicação bloqueada: sem token/rede/repo de mídia)
 - [ ] A Guerra do Contestado e a fronteira com Santa Catarina
 - [x] A Ferrovia Paranaguá–Curitiba: como uma obra do século XIX subiu a Serra do Mar → `2026-11-19_ferrovia-paranagua-curitiba.json` (artes prontas; publicação bloqueada: sem token/rede/repo de mídia)

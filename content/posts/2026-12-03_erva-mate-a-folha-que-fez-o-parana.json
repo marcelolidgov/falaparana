@@ -1,0 +1,87 @@
+{
+  "slug": "2026-12-03_erva-mate-a-folha-que-fez-o-parana",
+  "data_publicacao": "2026-12-03T11:30:00-03:00",
+  "editoria": "historia",
+  "formato": "carrossel",
+  "status": "pronto",
+  "objetivo": "salvamentos (linha do tempo da erva-mate) e compartilhamentos ('manda pra quem não larga o chimarrão'); série Você sabia?, esquenta para o aniversário do Paraná (19/12)",
+  "fontes": [
+    "https://www.administracao.pr.gov.br/sites/default/arquivos_restritos/files/documento/2025-12/raizes_emancipacao.pdf",
+    "https://fiepr.org.br/sindicatos/sindimate-old/uploadAddress/A%20Produ%C3%A7%C3%A3o%20de%20Erva%20Mate%20e%20a%20Inicia%C3%A7%C3%A3o%20Industrial%20do%20Paran%C3%A1[37677][6394].pdf",
+    "https://www.assembleia.pr.leg.br/deputados/perfil/ildefonso-pereira-correia-barao-de-serro-azul",
+    "https://www.camara.leg.br/noticias/122894-CAMARA-APROVA-INCLUSAO-DO-BARAO-DO-SERRO-AZUL-ENTRE-OS-HEROIS-DA-PATRIA",
+    "https://www.casamilitar.pr.gov.br/Pagina/Bandeira-e-Hino-do-Parana",
+    "https://biblioteca.ibge.gov.br/visualizacao/periodicos/74/pevs_2024_v39_informativo.pdf",
+    "https://www.parana.pr.gov.br/aen/Noticia/Com-alta-de-207-Parana-consolida-vice-lideranca-no-valor-da-producao-florestal",
+    "https://www.parana.pr.gov.br/aen/Noticia/Cultivo-de-erva-mate-do-Parana-vira-Patrimonio-Agricola-Mundial-das-Nacoes-Unidas"
+  ],
+  "legenda": "Antes da soja, antes do café, quem bancava o Paraná era uma folha: a erva-mate. 🧉🌲\n\nVocê sabia? Os indígenas já tomavam a \"caá\" muito antes de 1500. Os jesuítas do Guairá tentaram proibir a \"erva do diabo\" e não conseguiram. Em 1820 chegou a Paranaguá o primeiro engenho, e em 1853, ano da emancipação, já eram cerca de 90 engenhos mandando mate para Argentina, Uruguai e Chile. Foi a elite ervateira de Curitiba que puxou a separação de São Paulo, e o mate sustentou a economia do estado por quase 80 anos.\n\nTem ramo de erva-mate até na bandeira do Paraná. E a história não acabou: em 2024, o estado respondeu por 85,8% da erva-mate extraída no Brasil (IBGE).\n\nArrasta pro lado 👉 e salva pra contar na próxima roda de chimarrão.\n\nManda pra quem não larga a cuia.\n\nE aí: na sua cidade é chimarrão ou tererê? Conta aqui 👇",
+  "hashtags": [
+    "#historiadoparana",
+    "#ervamate",
+    "#chimarrao",
+    "#parana",
+    "#falaparana"
+  ],
+  "slides": [
+    {
+      "tipo": "capa",
+      "etiqueta": "Você sabia?",
+      "titulo": "A folha que *fez o Paraná*",
+      "subtitulo": "Antes da soja e do café, quem mandava na economia era a erva-mate. A história em 8 fatos."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "01",
+      "ponto": "Primeiro foi *dos indígenas*",
+      "texto": "Bem antes de 1500, os povos indígenas já tomavam a erva, que chamavam de caá. O jeito de cultivar à sombra da mata nasceu com eles e com as comunidades tradicionais."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "02",
+      "ponto": "A *erva do diabo*",
+      "texto": "Nas reduções jesuíticas do Guairá, os padres chamavam o mate de \"erva do diabo\" e chegaram a proibir o consumo. Não adiantou nada: o hábito só cresceu."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "03",
+      "ponto": "O primeiro *engenho*",
+      "texto": "Em 1820, o espanhol Francisco Alzagarray chegou a Paranaguá e montou o primeiro engenho de erva-mate. Movidos a roda d'água, os engenhos se espalharam pelo litoral e por Curitiba."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "04",
+      "ponto": "1853: *90 engenhos*",
+      "texto": "No ano em que o Paraná virou província, já eram cerca de 90 engenhos. O mate descia pelo porto de Paranaguá rumo à Argentina, ao Uruguai e ao Chile."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "05",
+      "ponto": "O motor da *emancipação*",
+      "texto": "Curitiba virou centro das rotas do gado e da erva. A elite que enriqueceu ali puxou a separação de São Paulo. E o mate sustentou a economia do estado por quase 80 anos."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "06",
+      "ponto": "O *barão* do mate",
+      "texto": "Ildefonso Pereira Correia, o Barão do Serro Azul, tinha fábricas de erva em Antonina, Paranaguá e Curitiba. Em 1894, foi fuzilado no km 65 da ferrovia da Serra do Mar."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "07",
+      "ponto": "Está *na bandeira*",
+      "texto": "Repara na bandeira do Paraná: a esfera azul é cercada por um ramo de pinheiro, à direita, e outro de erva-mate, à esquerda."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "08",
+      "ponto": "Ainda somos *os maiores*",
+      "texto": "Em 2024, o Paraná fez 85,8% da erva-mate extraída no Brasil (IBGE). Só São Mateus do Sul respondeu por 17,2%. E, em 2025, a ONU reconheceu o nosso cultivo sombreado."
+    },
+    {
+      "tipo": "fechamento",
+      "titulo": "Chimarrão ou tererê?",
+      "pergunta": "qual você toma e de onde você é?"
+    }
+  ]
+}
