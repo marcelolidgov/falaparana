@@ -36,6 +36,7 @@ Regras: verificar fonte antes de escrever; marcar `[x]` quando virar JSON em `co
 - [ ] Pinhão: curiosidades e receitas por região
 
 ## Negócios — aprovação
+- [x] O Boticário nasceu numa farmácia de Curitiba (1977 → quase 4 mil lojas; Euromonitor 2026) → `2026-12-04_boticario-nasceu-em-curitiba.json` (status revisao, aguardando o Marcelão)
 - [x] Cooperativas: por que o Paraná é líder → `2026-11-13_cooperativas-do-parana.json` (aprovado pelo Marcelão em 30/11; publicação bloqueada: sem token/rede/repo de mídia)
 - [x] O Paraná no agro: o que o estado mais produz → `2026-11-27_o-que-o-parana-mais-produz.json` (aprovado pelo Marcelão em 30/11; publicação bloqueada: sem token/rede/repo de mídia)
 

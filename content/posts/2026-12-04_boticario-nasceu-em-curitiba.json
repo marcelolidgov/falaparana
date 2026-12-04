@@ -1,0 +1,81 @@
+{
+  "slug": "2026-12-04_boticario-nasceu-em-curitiba",
+  "data_publicacao": "2026-12-04T18:30:00-03:00",
+  "editoria": "negocios",
+  "formato": "carrossel",
+  "status": "revisao",
+  "objetivo": "compartilhamentos ('manda pra quem não sabia que o Boticário é daqui') e comentários com sugestões de próximas empresas",
+  "fontes": [
+    "https://www.grupoboticario.com.br/en/grupo-boticario/",
+    "https://consumidormoderno.com.br/perfil-miguel-krigsner/",
+    "https://consumidormoderno.com.br/oboticario-maior-varejo-de-bleza-do-mundo-cm/",
+    "https://forbes.com.br/forbes-money/2026/03/grupo-boticario-se-torna-maior-varejista-de-beleza-do-mundo-aponta-estudo/",
+    "https://www.tribunapr.com.br/noticias/economia/nascido-em-curitiba-o-boticario-e-o-maior-varejo-de-beleza-do-mundo/",
+    "https://www.parana.pr.gov.br/aen/Noticia/Grupo-Boticario-anuncia-R-200-milhoes-para-ampliar-producao-na-Regiao-Metropolitana-de",
+    "https://www.parana.pr.gov.br/aen/Noticia/Grupo-Boticario-anuncia-investimento-de-R-840-milhoes-no-Parana",
+    "https://www.parana.pr.gov.br/Noticia/Producao-paranaense-de-cosmeticos-e-destaque-no-cenario-nacional"
+  ],
+  "legenda": "Começou numa farmacinha de manipulação no centro de Curitiba. Hoje são quase 4 mil lojas. 💚\n\nO Boticário nasceu em 1977, aberto por Miguel Krigsner e três colegas com cerca de US$ 3 mil emprestados. Teve loja no Aeroporto Afonso Pena, primeira franquia em Brasília em 1980 e fábrica em São José dos Pinhais desde 1982. Em março de 2026, um estudo da Euromonitor apontou o grupo como o maior varejista de beleza do mundo.\n\nArrasta pro lado e vê como uma empresa paranaense chegou lá 👉\n\nManda pra quem não sabia que o Boticário é daqui e salva pra contar essa história depois.\n\nQue empresa nascida na sua cidade merece um post aqui? Conta nos comentários 👇",
+  "hashtags": [
+    "#negociosdoparana",
+    "#empreendedorismo",
+    "#curitiba",
+    "#historiadoparana",
+    "#falaparana"
+  ],
+  "slides": [
+    {
+      "tipo": "capa",
+      "etiqueta": "Negócios",
+      "titulo": "Da farmácia de Curitiba a quase *4 mil lojas*",
+      "subtitulo": "Como o Boticário, nascido no Paraná, virou gigante da beleza."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "01",
+      "ponto": "*1977*, centro de Curitiba",
+      "texto": "Tudo começou numa pequena farmácia de manipulação no centro da capital. Miguel Krigsner abriu o negócio com três colegas e cerca de US$ 3 mil emprestados de um tio."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "02",
+      "ponto": "A loja do *aeroporto*",
+      "texto": "A segunda loja abriu no Aeroporto Afonso Pena, em São José dos Pinhais. Segundo a própria empresa, foi uma virada: mostrou que a marca podia crescer além do Paraná."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "03",
+      "ponto": "Primeira *franquia*",
+      "texto": "Em 1980, poucos anos depois de abrir, a marca chegou a Brasília com a primeira unidade franqueada. As franquias viraram o motor da expansão pelo Brasil."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "04",
+      "ponto": "Fábrica na *Grande Curitiba*",
+      "texto": "A primeira fábrica foi montada em 1982, em São José dos Pinhais. Só em 2021, ela produziu 160 milhões de peças, segundo o governo do estado."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "05",
+      "ponto": "*R$ 840 milhões*",
+      "texto": "Em 2024, o grupo anunciou esse investimento para ampliar a fábrica de São José dos Pinhais: cerca de 40% mais capacidade e 200 empregos diretos previstos."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "06",
+      "ponto": "Muito além do *perfume*",
+      "texto": "O grupo cresceu com outras marcas, como Eudora, Quem Disse, Berenice?, Vult e Beleza na Web. E está em Portugal desde 1986."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "07",
+      "ponto": "*Nº 1* do mundo",
+      "texto": "Em março de 2026, um estudo global da Euromonitor apontou o Boticário como o maior varejista de beleza do mundo. Tudo isso com raiz no Paraná."
+    },
+    {
+      "tipo": "fechamento",
+      "titulo": "E na sua cidade?",
+      "pergunta": "que empresa nascida na sua cidade merece um post aqui?"
+    }
+  ]
+}
