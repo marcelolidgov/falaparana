@@ -44,5 +44,6 @@ Regras: verificar fonte antes de escrever; marcar `[x]` quando virar JSON em `co
 - [x] Notícia da semana (16/11): exportações de jan–out/2026 → `2026-11-16_exportacoes-do-parana.json` (aprovado pelo Marcelão em 30/11; publicação bloqueada: sem token/rede/repo de mídia)
 - [x] Notícia da semana (23/11): desemprego no PR cai a 3%, menor da série (IBGE, 3º tri/2026) → `2026-11-23_desemprego-recorde-parana.json` (aprovado pelo Marcelão em 30/11; publicação bloqueada: sem token/rede/repo de mídia)
 - [x] Notícia da semana (30/11): 13º dos servidores estaduais em 16/12 e folha em 29/12 (Seap) → `2026-11-30_13o-servidores-estaduais.json` (status revisao, aguardando o Marcelão)
+- [x] Notícia da semana (07/12): Cataratas batem recorde anual de visitantes um mês antes do fim do ano (AEN, 03/12) → `2026-12-07_cataratas-recorde-de-visitantes.json` (status revisao, aguardando o Marcelão)
 - [ ] Resumo semanal: 3 notícias que importam pro Paraná (fontes: AEN, ALEP, TCE-PR)
 - [ ] Ideias apuradas na AEN (09–13/11, conferir números na página antes de usar): PIB do PR 2024 (4ª economia); Portos do Paraná recorde em outubro; Sanepar 82 mil famílias com esgoto em 2026; El Niño e chuva acima da média até março (Simepar)

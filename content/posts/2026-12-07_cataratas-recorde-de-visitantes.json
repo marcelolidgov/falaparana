@@ -1,0 +1,73 @@
+{
+  "slug": "2026-12-07_cataratas-recorde-de-visitantes",
+  "data_publicacao": "2026-12-07T18:30:00-03:00",
+  "editoria": "noticia",
+  "formato": "carrossel",
+  "status": "revisao",
+  "objetivo": "compartilhamentos ('manda pra quem ainda não foi nas Cataratas') e comentários (de qual cidade você veio)",
+  "fontes": [
+    "Fonte primária — AEN (Agência Estadual de Notícias do Paraná), 03/12/2026: https://www.parana.pr.gov.br/aen/Noticia/Parque-Nacional-do-Iguacu-bate-recorde-anual-de-visitantes-um-mes-antes-de-encerrar — 2.058.540 visitantes em 1º/12/2026, superando o total de 2025 (2.058.539); 2 milhões ultrapassados em 21/11 (feriado da Consciência Negra), antes de dezembro pela 1ª vez (em 2019 e 2025 só perto do Natal); novembro/2026: 188.395 visitas (105.960 brasileiros, 52.599 estrangeiros, 24.135 do Mercosul, 5.701 de municípios lindeiros); 204 países e territórios; 1,2 milhão de brasileiros; projeção de 2,2 a 2,3 milhões no ano (Urbia+Cataratas, concessionária da visitação)",
+    "Diário do Turismo, 02/12/2026: https://diariodoturismo.com.br/parque-nacional-do-iguacu-bate-recorde-historico-de-visitantes/ — recorde em 1º/12, 204 países e territórios, projeção de 2,2 a 2,3 milhões. ATENÇÃO: cita 2.059.058 no balanço consolidado e 2.058.540 na legenda da foto; usamos 2.058.540 (AEN)",
+    "Agência Gov (EBC), jan/2026: https://agenciagov.ebc.com.br/noticias/202601/marco-historico-parque-nacional-do-iguacu-recebe-mais-de-2-milhoes-de-visitantes-em-2025 — 2025 foi o recorde anterior (superou 2019). ATENÇÃO: dava 2.020.359 visitantes em 2025; a AEN de dez/2026 usa 2.058.539 (número revisado). Por isso a arte não cita o total de 2025, só que ele foi superado",
+    "Decreto nº 1.035, de 10/01/1939 (cria o Parque Nacional do Iguaçu), cópia na FAOLEX/FAO: https://faolex.fao.org/docs/pdf/bra24777.pdf",
+    "IUCN World Heritage Outlook — Iguaçu National Park, inscrito como Patrimônio Mundial (natural) em 1986: https://worldheritageoutlook.iucn.org/node/1016"
+  ],
+  "legenda": "As Cataratas do Iguaçu bateram recorde de visitantes um mês antes de o ano acabar. 🌊\n\nNo dia 1º de dezembro, o Parque Nacional do Iguaçu, em Foz do Iguaçu, chegou a 2.058.540 visitas em 2026 e passou o total de 2025 inteiro, que era o maior da história do parque. A marca de 2 milhões já tinha sido batida no feriado de 21 de novembro: em 2019 e 2025, isso só aconteceu perto do Natal.\n\nSó em novembro foram 188.395 visitas. Em 2026, o parque recebeu gente de 204 países e territórios, e a previsão é fechar o ano entre 2,2 e 2,3 milhões de visitas.\n\nO parque foi criado em 1939 e é Patrimônio Natural da Humanidade pela Unesco desde 1986.\n\nJá foi nas Cataratas? Conta aqui de qual cidade você veio e manda pra quem ainda não foi 👇\n\nFonte: Agência Estadual de Notícias do Paraná (03/12/2026), Decreto 1.035/1939 e Unesco/IUCN.",
+  "hashtags": [
+    "#cataratasdoiguacu",
+    "#fozdoiguacu",
+    "#parquenacionaldoiguacu",
+    "#parana",
+    "#falaparana"
+  ],
+  "slides": [
+    {
+      "tipo": "capa",
+      "fundo": "#14201C",
+      "etiqueta": "Notícia da semana",
+      "titulo": "Cataratas batem recorde *um mês antes* do fim do ano",
+      "subtitulo": "O Parque Nacional do Iguaçu já superou 2025."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "01",
+      "ponto": "*2.058.540* visitas",
+      "texto": "Foi o número que o parque atingiu em 1º de dezembro. Com ele, 2026 passou o total de 2025 inteiro, que era o recorde."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "02",
+      "ponto": "*2 milhões* antes de dezembro",
+      "texto": "A marca de 2 milhões caiu no feriado de 21 de novembro. Em 2019 e 2025, isso só aconteceu perto do Natal."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "03",
+      "ponto": "*188* mil só em novembro",
+      "texto": "Foram 188.395 visitas no mês: 105.960 brasileiros e 52.599 estrangeiros, além de visitantes do Mercosul e das cidades vizinhas."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "04",
+      "ponto": "Gente de *204* países",
+      "texto": "Visitantes de 204 países e territórios passaram pelas Cataratas em 2026. Cerca de 1,2 milhão eram brasileiros."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "05",
+      "ponto": "Rumo a *2,3 milhões*",
+      "texto": "Se o ritmo continuar, a concessionária que cuida da visitação projeta fechar 2026 entre 2,2 e 2,3 milhões de visitas."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "06",
+      "ponto": "Parque desde *1939*",
+      "texto": "O Parque Nacional do Iguaçu foi criado por decreto em janeiro de 1939. Desde 1986, é Patrimônio Natural da Humanidade pela Unesco."
+    },
+    {
+      "tipo": "fechamento",
+      "titulo": "Já foi nas Cataratas?",
+      "pergunta": "conta de qual cidade você veio"
+    }
+  ]
+}
