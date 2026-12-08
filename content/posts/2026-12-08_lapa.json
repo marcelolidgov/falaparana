@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-08_lapa",
+  "data_publicacao": "2026-12-08T11:30:00-03:00",
+  "editoria": "cultura",
+  "formato": "carrossel",
+  "status": "pronto",
+  "objetivo": "compartilhamentos ('manda pra quem é da Lapa') e salvamentos (roteiro histórico perto de Curitiba); série Cidade da Semana",
+  "fontes": [
+    "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/lapa.pdf",
+    "https://www.viajeparana.com/index.php/en/Lapa",
+    "https://www.parana.pr.gov.br/Audio/MIS-PR-inaugura-exposicao-sobre-o-teatro-da-Lapa-em-parceria-com-o-Iphan",
+    "https://pmpr.pr.gov.br/print/pdf/node/35714",
+    "https://ebrevistas.eb.mil.br/ADN/article/download/5054/4328/10038",
+    "https://www.gazetadopovo.com.br/parana/lapa-centro-historico-tombamento-30-anos/"
+  ],
+  "legenda": "Uma cidade aguentou 26 dias de cerco em 1894. E ela fica a uns 70 km de Curitiba. 🏛️\n\nCidade da Semana: Lapa. Nasceu no Caminho das Tropas, virou freguesia em 1769 e ganhou o nome por causa das pedras da região. Em 1894, na Revolução Federalista, uns 900 defensores comandados pelo coronel Gomes Carneiro seguraram o avanço dos federalistas por 26 dias. Carneiro morreu em 9 de fevereiro, hoje Dia Nacional do Cerco da Lapa.\n\nO centro histórico tem 14 quarteirões tombados pelo Estado (1989) e pelo Iphan (1998), com o Theatro São João, erguido entre 1873 e 1876, e o Panteão dos Heróis. Pra fechar, mesa tropeira: quirera, paçoca de charque e virado.\n\nArrasta pro lado 👉 e salva pro próximo bate-volta saindo de Curitiba.\n\nManda pra quem é da Lapa ou pra quem ama cidade histórica.\n\nE você, qual cidade quer ver na próxima Cidade da Semana? Conta aqui 👇",
+  "hashtags": [
+    "#lapa",
+    "#cercodalapa",
+    "#cidadehistorica",
+    "#cidadedasemana",
+    "#falaparana"
+  ],
+  "slides": [
+    {
+      "tipo": "capa",
+      "etiqueta": "Cidade da Semana",
+      "titulo": "A cidade que aguentou *26 dias* de cerco",
+      "subtitulo": "Tropeiros, guerra e um teatro imperial: a Lapa em 7 fatos."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "01",
+      "ponto": "Filha das *tropas*",
+      "texto": "A Lapa nasceu no Caminho das Tropas, a rota de Viamão a Sorocaba. Em 13 de junho de 1769, virou a freguesia de Santo Antônio."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "02",
+      "ponto": "Nome de *pedra*",
+      "texto": "Já foi Vila Nova do Príncipe, desde 1806. Em 1872 virou cidade com o nome de Lapa, por causa da quantidade de pedras da região."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "03",
+      "ponto": "Teatro de *1876*",
+      "texto": "O Theatro São João foi erguido entre 1873 e 1876. Em 1880 recebeu Dom Pedro II e a imperatriz. Já foi enfermaria, cinema e rádio."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "04",
+      "ponto": "O *Cerco* de 1894",
+      "texto": "Na Revolução Federalista, uns 900 defensores seguraram a cidade contra os federalistas por 26 dias. No fim, sobravam cerca de 500."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "05",
+      "ponto": "Herói *Carneiro*",
+      "texto": "Quem comandava a defesa era o coronel Gomes Carneiro. Ferido, morreu em 9 de fevereiro de 1894. Hoje é o Dia Nacional do Cerco da Lapa."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "06",
+      "ponto": "Centro *tombado*",
+      "texto": "São 14 quarteirões de centro histórico, tombados pelo Estado em 1989 e pelo Iphan em 1998. No Panteão dos Heróis ficam restos mortais de quem lutou no cerco."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "07",
+      "ponto": "Mesa *tropeira*",
+      "texto": "Quirera, paçoca de charque, torresmo e virado tropeiro. E a 10 minutos do centro fica a Gruta do Monge, lugar de romaria."
+    },
+    {
+      "tipo": "fechamento",
+      "titulo": "Já fez o bate-volta pra Lapa?",
+      "pergunta": "qual cidade vem na próxima Cidade da Semana?"
+    }
+  ]
+}
