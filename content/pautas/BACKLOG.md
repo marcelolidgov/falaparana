@@ -22,6 +22,7 @@ Regras: verificar fonte antes de escrever; marcar `[x]` quando virar JSON em `co
 - [x] 18/11 — Reel Sete Quedas (41,8 s, sem trilha) → `2026-11-18_sete-quedas-reel.json` (pronto; publicação bloqueada: sem token/rede/repo de mídia)
 - [x] 25/11 — Reel Ferrovia Paranaguá–Curitiba (41,8 s, sem trilha) → `2026-11-25_ferrovia-paranagua-curitiba-reel.json` (pronto; publicação bloqueada: sem token/rede/repo de mídia)
 - [x] 02/12 — Reel Paranaguá, a cidade mais antiga (37,3 s, sem trilha) → `2026-12-02_paranagua-cidade-mais-antiga-reel.json` (pronto; publicação bloqueada: sem token/rede/repo de mídia)
+- [x] 09/12 — Reel Erva-mate, a folha que fez o Paraná (41,4 s, sem trilha) → `2026-12-09_erva-mate-a-folha-que-fez-o-parana-reel.json` (pronto; publicação bloqueada: sem token/rede/repo de mídia)
 
 ## Cidade da Semana — automática (cultura)
 - [x] Morretes → `2026-11-17_morretes.json` (artes prontas; publicação bloqueada: sem token/rede/repo de mídia)
