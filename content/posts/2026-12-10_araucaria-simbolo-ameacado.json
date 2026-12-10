@@ -1,0 +1,82 @@
+{
+  "slug": "2026-12-10_araucaria-simbolo-ameacado",
+  "data_publicacao": "2026-12-10T11:30:00-03:00",
+  "editoria": "historia",
+  "formato": "carrossel",
+  "status": "pronto",
+  "objetivo": "salvamentos (fatos da araucária, mito da gralha-azul) e compartilhamentos ('manda pra quem ama pinhão'); série Você sabia?, esquenta para o aniversário do Paraná (19/12)",
+  "fontes": [
+    "https://www.curitiba.pr.gov.br/conteudo/historia-fundacao-e-nome-da-cidade/207",
+    "https://www.casamilitar.pr.gov.br/Pagina/Bandeira-e-Hino-do-Parana",
+    "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/304455/1/CT0060.pdf",
+    "https://www.iat.pr.gov.br/print/pdf/node/2269",
+    "https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2020-03/parte_1_2_margit_hauer.pdf",
+    "https://agencia.fapesp.br/paisagem-quase-historica/3710",
+    "https://threatenedconifers.rbge.org.uk/conifers/araucaria-angustifolia",
+    "https://www.parana.pr.gov.br/aen/Noticia/Parana-planta-o-futuro-distribuicao-de-668-mil-mudas-de-Araucaria-reforca-simbolo-do",
+    "https://www.parana.pr.gov.br/aen/Noticia/IAT-adia-temporada-de-pinhao-no-Parana-para-garantir-extracao-sustentavel"
+  ],
+  "legenda": "A árvore que deu nome a Curitiba quase sumiu do mapa. 🌲\n\nVocê sabia? Curitiba vem do guarani kur yt yba, \"grande quantidade de pinheiros\". A araucária, o pinheiro-do-paraná, está na bandeira do estado, chega a 35 metros, vive até 250 anos e a pinha leva uns dois anos pra amadurecer.\n\nE a gralha-azul? Ajuda a espalhar pinhão, mas quase não desce ao chão. Quem enterra a semente pra comer depois é a gralha-picaça, segundo a Embrapa.\n\nNo século 20, a madeira virou casa, móvel e exportação. Resultado: resta perto de 3% da floresta com araucária, e a espécie está criticamente em perigo na lista da IUCN. A boa notícia: o IAT já distribuiu mais de 668 mil mudas desde 2019, e o pinhão só pode ser colhido a partir de 15 de abril.\n\nArrasta pro lado 👉 e salva pra contar na próxima pinhãozada.\n\nManda pra quem ama pinhão.\n\nE aí: na sua cidade ainda tem pinheiral? Conta aqui 👇",
+  "hashtags": [
+    "#araucaria",
+    "#pinhao",
+    "#gralhaazul",
+    "#historiadoparana",
+    "#falaparana"
+  ],
+  "slides": [
+    {
+      "tipo": "capa",
+      "etiqueta": "Você sabia?",
+      "titulo": "O símbolo do Paraná *quase sumiu*",
+      "subtitulo": "Por que a araucária é a nossa árvore, e o que sobrou dela. A história em 7 fatos."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "01",
+      "ponto": "Deu nome à *capital*",
+      "texto": "Curitiba vem do guarani kur yt yba: \"grande quantidade de pinheiros, pinheiral\". A vila de 1693 se chamava Nossa Senhora da Luz dos Pinhais."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "02",
+      "ponto": "Está *na bandeira*",
+      "texto": "Na bandeira do Paraná, a esfera azul é cercada por um ramo de pinheiro, à direita, e outro de erva-mate, à esquerda. A araucária é a árvore-símbolo do estado."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "03",
+      "ponto": "Gigante *paciente*",
+      "texto": "Chega a 35 metros e vive de 140 a 250 anos. Tem árvore macho e árvore fêmea. Depois da polinização, a pinha leva uns dois anos pra amadurecer."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "04",
+      "ponto": "O mito da *gralha*",
+      "texto": "A gralha-azul tem fama de plantar araucária. Ela ajuda a espalhar pinhão, mas quase não desce ao chão, diz a Embrapa. Quem enterra pinhão pra comer depois é a prima dela, a gralha-picaça."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "05",
+      "ponto": "Virou *madeira*",
+      "texto": "O pinho virou casa, móvel e exportação. Até 1930, as serrarias se espalharam ao longo das ferrovias. A venda de pinho chegou a render mais ao estado que a erva-mate."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "06",
+      "ponto": "Sobrou *3%*",
+      "texto": "A floresta com araucária cobria cerca de 185 mil km² no Brasil. Hoje resta perto de 3%. Na lista vermelha da IUCN, a espécie está criticamente em perigo."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "07",
+      "ponto": "Dá pra *salvar*",
+      "texto": "O IAT distribuiu de graça mais de 668 mil mudas de araucária entre 2019 e junho de 2026. E o pinhão só pode ser colhido a partir de 15 de abril, com a pinha madura."
+    },
+    {
+      "tipo": "fechamento",
+      "titulo": "Tem araucária na sua cidade?",
+      "pergunta": "de qual cidade você é? Conta se ainda tem pinheiral por aí."
+    }
+  ]
+}
