@@ -1,0 +1,73 @@
+{
+  "slug": "2026-12-11_matte-leao-nasceu-em-curitiba",
+  "data_publicacao": "2026-12-11T18:30:00-03:00",
+  "editoria": "negocios",
+  "formato": "carrossel",
+  "status": "revisao",
+  "objetivo": "compartilhamentos ('manda pra quem acha que o Matte Leão é carioca') e salvamentos; conecta com a série da erva-mate (03/12 e 09/12)",
+  "fontes": [
+    "https://www.coca-cola.com/br/pt/social/marcas-que-a-gente-ama/chas-leao",
+    "https://www.gazetadopovo.com.br/conteudo-publicitario/brde/palacete-dos-leoes-simbolo-de-uma-epoca/",
+    "https://www.gazetadopovo.com.br/curitiba/como-os-casaroes-de-curitiba-revelam-a-riqueza-do-ciclo-da-erva-mate/",
+    "https://www.gazetadopovo.com.br/vida-e-cidadania/fabrica-de-saudades-16eeoi58oc8wrbc6nqqel0wum",
+    "https://www.brazzil.com/8067-brazils-centenary-matte-leao-has-joined-the-coke-family/",
+    "https://www.curitiba.pr.gov.br/noticias/seis-lugares-em-curitiba-para-conhecer-um-pouco-do-legado-ervateiro-na-cidade/78749"
+  ],
+  "legenda": "O mate gelado da praia carioca tem sotaque paranaense. 🧉\n\nO Matte Leão nasceu da Leão Junior, empresa de erva-mate fundada em 1901 por Agostinho Ermelino de Leão Júnior, em pleno ciclo da erva-mate no Paraná. Com a morte dele em 1907, a esposa, Maria Clara, comandou os negócios por quase três décadas. Na época da Segunda Guerra veio o chá-mate torrado em saquinhos, que conquistou o Rio. Em 2007, depois de 106 anos nas mãos da família, a empresa passou para a Coca-Cola, e a fábrica foi para Fazenda Rio Grande, na Grande Curitiba.\n\nArrasta pro lado e vê a história completa 👉\n\nManda pra quem acha que o Matte Leão é carioca e salva pra visitar o Palacete dos Leões, a casa da família, que hoje é espaço cultural gratuito em Curitiba.\n\nGelado, quente ou chimarrão: como você toma o seu mate? Conta aqui 👇",
+  "hashtags": [
+    "#negociosdoparana",
+    "#ervamate",
+    "#curitiba",
+    "#historiadoparana",
+    "#falaparana"
+  ],
+  "slides": [
+    {
+      "tipo": "capa",
+      "etiqueta": "Negócios",
+      "titulo": "O mate da praia carioca nasceu em *Curitiba*",
+      "subtitulo": "A história do Matte Leão, de 1901 até a Coca-Cola."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "01",
+      "ponto": "*1901*, erva-mate paranaense",
+      "texto": "Agostinho Ermelino de Leão Júnior começou a industrializar e vender erva-mate e fundou a Leão Junior. Era o auge do ciclo da erva-mate, que enriqueceu Curitiba."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "02",
+      "ponto": "O *Palacete dos Leões*",
+      "texto": "A casa da família, no Alto da Glória, ficou pronta em 1902. Hoje é o Espaço Cultural BRDE, com entrada gratuita. Dá pra visitar."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "03",
+      "ponto": "*Maria Clara* no comando",
+      "texto": "Com a morte do fundador, em 1907, a esposa assumiu os negócios por quase três décadas. Segundo a marca, foi a primeira mulher a dirigir uma indústria de grande porte no Brasil."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "04",
+      "ponto": "Nasce o *chá torrado*",
+      "texto": "Na Segunda Guerra, ficou difícil importar chá inglês. A Leão passou a vender mate torrado em saquinhos, e o Matte Leão estourou no Rio: nas praias e no Maracanã."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "05",
+      "ponto": "*106 anos* de família",
+      "texto": "Em 2007, a empresa passou para a Coca-Cola. Na época, era a maior produtora de chás prontos do Brasil e tinha cerca de 700 funcionários."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "06",
+      "ponto": "Ainda *paranaense*",
+      "texto": "A produção saiu do Rebouças, em Curitiba, para Fazenda Rio Grande, na Grande Curitiba. Em 2009, a marca abriu ali o que chama de primeira fábrica verde da América Latina."
+    },
+    {
+      "tipo": "fechamento",
+      "titulo": "E você?",
+      "pergunta": "gelado, quente ou chimarrão: como você toma o seu mate?"
+    }
+  ]
+}
