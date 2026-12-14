@@ -1,0 +1,77 @@
+{
+  "slug": "2026-12-14_porto-seco-de-foz",
+  "data_publicacao": "2026-12-14T18:30:00-03:00",
+  "editoria": "noticia",
+  "formato": "carrossel",
+  "status": "revisao",
+  "objetivo": "compartilhamentos ('manda pra quem vive na estrada / é de Foz') e salvamentos (explica o que é porto seco com números)",
+  "fontes": [
+    "Fonte primária — AEN (Agência Estadual de Notícias do Paraná), 10/12/2026: https://www.parana.pr.gov.br/aen/Noticia/Governador-participa-em-Foz-do-Iguacu-do-lancamento-do-maior-porto-seco-da-America — lançamento em 10/12/2026 do novo Porto Seco de Foz do Iguaçu, operado pela Multilog com a Receita Federal; cerca de R$ 500 milhões; 450 mil m² às margens da BR-277, perto da Perimetral Leste; até 2 mil caminhões/dia (complexo + pátio de triagem); Receita Federal, Anvisa e Ministério da Agricultura no mesmo espaço; aduana argentina dentro do recinto (controle integrado num único ponto); 1ª área de porto seco de fronteira dedicada a contêineres (mil unidades); 25 mil m² para cargas do modal marítimo, principalmente do Paraguai, escoadas por Paranaguá; restaurante, 85 sanitários e 100 chuveiros para motoristas; Receita prevê pleno funcionamento em 2027; porto atual (Multilog desde 2016, no perímetro urbano) é o maior da América Latina em cargas terrestres e movimentou US$ 9,7 bilhões e liberou 215.070 caminhões no ano anterior, segundo a Receita Federal",
+    "AEN, 02/05/2024 (anúncio da obra): https://www.parana.pr.gov.br/aen/Noticia/Novo-Porto-Seco-de-Foz-do-Iguacu-vai-dobrar-movimentacao-de-cargas-na-triplice — R$ 500 milhões, Multilog vencedora de licitação da Receita, porto atual dos anos 1980 e saturado. ATENÇÃO: citava 550 mil m² e conclusão no fim de 2025; usamos os números atualizados de 10/12/2026 (450 mil m², pleno funcionamento em 2027)",
+    "Bem Paraná: https://www.bemparana.com.br/noticias/parana/com-investimento-de-meio-bilhao-de-reais-parana-tera-o-maior-porto-seco-da-america-latina/ — investimento de meio bilhão e 'maior porto seco da América Latina' (veículo independente)"
+  ],
+  "legenda": "Foz do Iguaçu vai ganhar o maior porto seco da América Latina. 🚛\n\nO novo Porto Seco foi lançado em 10 de dezembro, às margens da BR-277, perto da Perimetral Leste. São 450 mil m² e cerca de R$ 500 milhões de investimento da Multilog, que opera o porto seco de Foz desde 2016, em parceria com a Receita Federal.\n\nO complexo terá capacidade para até 2 mil caminhões por dia. Receita Federal, Anvisa e Ministério da Agricultura vão trabalhar no mesmo lugar, e a aduana argentina também vai funcionar ali dentro: o controle das cargas entre Brasil e Argentina passa a ser feito num ponto só.\n\nO porto atual fica dentro da cidade e já é o maior da América Latina em cargas por terra: no ano passado, foram US$ 9,7 bilhões em mercadorias e 215.070 caminhões liberados, segundo a Receita Federal. A previsão é de pleno funcionamento do novo porto em 2027.\n\nJá pegou fila de caminhão na BR-277? Conta aqui de qual cidade você é e manda pra quem vive na estrada 👇\n\nFonte: Agência Estadual de Notícias do Paraná (10/12/2026) e Receita Federal.",
+  "hashtags": [
+    "#fozdoiguacu",
+    "#portoseco",
+    "#triplicefronteira",
+    "#parana",
+    "#falaparana"
+  ],
+  "slides": [
+    {
+      "tipo": "capa",
+      "fundo": "#14201C",
+      "etiqueta": "Notícia da semana",
+      "titulo": "Foz vai ter o *maior porto seco* da América Latina",
+      "subtitulo": "Lançado em 10/12, ele deve operar por completo em 2027."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "01",
+      "ponto": "O que é *porto seco*?",
+      "texto": "É uma aduana longe do mar. As cargas que cruzam a fronteira de caminhão são vistoriadas e liberadas ali, com Receita Federal, Anvisa e Ministério da Agricultura no mesmo lugar."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "02",
+      "ponto": "Até *2 mil* caminhões por dia",
+      "texto": "É a capacidade do novo complexo, somando o recinto e o pátio de triagem. Ele fica às margens da BR-277, perto da Perimetral Leste. O porto atual fica dentro da cidade."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "03",
+      "ponto": "*R$ 500 milhões* de investimento",
+      "texto": "É o que a Multilog, que opera o porto seco de Foz desde 2016, investe no complexo de 450 mil m², em parceria com a Receita Federal."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "04",
+      "ponto": "*US$ 9,7 bilhões* por ano",
+      "texto": "Foi o valor das cargas que passaram pelo porto seco atual no ano passado, em 215.070 caminhões, segundo a Receita. Ele já é o maior da América Latina em cargas por terra."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "05",
+      "ponto": "A *Argentina* no mesmo pátio",
+      "texto": "A aduana argentina vai funcionar dentro do novo porto. Brasil e Argentina vão fazer o controle das cargas lado a lado, num lugar só."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "06",
+      "ponto": "Do Paraguai até *Paranaguá*",
+      "texto": "É o primeiro porto seco de fronteira com área só para contêineres, com lugar para mil. Cargas do Paraguai passam por ali rumo ao Porto de Paranaguá."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "07",
+      "ponto": "Funcionando em *2027*",
+      "texto": "É a previsão da Receita Federal para o porto operar por completo. O motorista ganha estrutura própria: restaurante, 100 chuveiros e área de descanso."
+    },
+    {
+      "tipo": "fechamento",
+      "titulo": "Já pegou fila de caminhão em Foz?",
+      "pergunta": "conta de qual cidade você é"
+    }
+  ]
+}
