@@ -1,0 +1,34 @@
+{
+  "slug": "2026-12-15_londrina",
+  "data_publicacao": "2026-12-15T11:30:00-03:00",
+  "editoria": "cultura",
+  "formato": "carrossel",
+  "status": "pronto",
+  "objetivo": "compartilhamentos ('manda pra quem é pé-vermelho') e salvamentos; série Cidade da Semana, na semana do aniversário de 92 anos de Londrina (10/12)",
+  "fontes": [
+    "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/londrina.pdf",
+    "https://blog.londrina.pr.gov.br/?p=249239",
+    "https://sites.uel.br/museu/wp-content/uploads/2024/11/7-Boletim-Patrimonio-tres-boccas.pdf",
+    "https://sites.uel.br/museu/wp-content/uploads/2023/07/Colecao-fotografica-George-Craig-Smith-Universidade-Estadual-de-.pdf",
+    "https://sites.uel.br/ndph/wp-content/uploads/2022/08/A-GEADA-NEGRA-DE-1975-MARCOS-NAS-MEMORIAS-PELA-IMPRENSA-E-ESTUDO-DE-CASO-EM-LONDRINA-E-REGIAO-NORTE-DO-PARANA.pdf",
+    "https://www.parana.pr.gov.br/Audio/Ha-50-anos-geada-negra-marcava-fim-de-um-ciclo-e-diversificacao-da-economia-do-Parana",
+    "https://www.parana.pr.gov.br/aen/Noticia/Museu-de-Arte-de-Londrina-e-o-primeiro-do-Norte-do-Parana-ser-tombado-pelo-Patrimonio",
+    "https://periodicos.uem.br/ojs/index.php/Percurso/article/view/49469/751375140524",
+    "https://acervodigital.ufpr.br/handle/1884/6029?show=full",
+    "https://www.parana.pr.gov.br/aen/Noticia/Populacao-paranaense-cresceu-em-cidades-polo-do-Interior-e-RMC-confira-o-raio-x-do"
+  ],
+  "legenda": "Londrina já foi chamada de capital mundial do café. E acabou de fazer 92 anos. ☕\n\nCidade da Semana: Londrina, a segunda maior cidade do Paraná. A primeira caravana da Companhia de Terras Norte do Paraná chegou em 21 de agosto de 1929. O nome é uma referência a Londres, de onde vinha o dinheiro da colonização. O município foi instalado em 10 de dezembro de 1934, e é essa a data do aniversário.\n\nDepois vieram o café, a geada negra de 1975, a rodoviária de Vilanova Artigas que virou Museu de Arte, o Lago Igapó, inaugurado nos 25 anos da cidade, e o FILO, festival de teatro criado em 1968.\n\nArrasta pro lado 👉 e salva pra sua próxima ida ao Norte do Paraná.\n\nManda pra quem é pé-vermelho e morre de saudade de Londrina.\n\nE você, qual cidade quer ver na próxima Cidade da Semana? Conta aqui 👇",
+  "hashtags": ["#londrina", "#nortedoparana", "#pevermelho", "#cidadedasemana", "#falaparana"],
+  "slides": [
+    {"tipo": "capa", "etiqueta": "Cidade da Semana", "titulo": "A cidade que já foi *capital mundial do café*", "subtitulo": "Londrina acaba de fazer 92 anos. Conheça a cidade em 8 fatos."},
+    {"tipo": "conteudo", "numero": "01", "ponto": "A *caravana*", "texto": "Em 21 de agosto de 1929 chegou a primeira caravana da Companhia de Terras Norte do Paraná. O líder, George Craig Smith, tinha só 20 anos."},
+    {"tipo": "conteudo", "numero": "02", "ponto": "Nome de *Londres*", "texto": "O dinheiro da colonização vinha de Londres. Por isso João Sampaio, presidente da companhia, propôs o nome Londrina."},
+    {"tipo": "conteudo", "numero": "03", "ponto": "Por que *10/12*?", "texto": "O município foi criado em 3 de dezembro de 1934 e instalado no dia 10. É a data da instalação que a cidade comemora, com feriado e tudo."},
+    {"tipo": "conteudo", "numero": "04", "ponto": "Terra do *café*", "texto": "A partir de 1944, com cafezal por todo lado, Londrina e região ganharam o apelido de capital mundial do café."},
+    {"tipo": "conteudo", "numero": "05", "ponto": "A *geada negra*", "texto": "Em 18 de julho de 1975, a geada destruiu pelo menos 60% dos cafezais do Paraná. O estado nunca mais liderou a produção de café no país."},
+    {"tipo": "conteudo", "numero": "06", "ponto": "Rodoviária que virou *museu*", "texto": "Projetada por Vilanova Artigas e Carlos Cascaldi, a rodoviária de 1952 tem sete abóbadas de concreto. Hoje é o Museu de Arte, tombado pelo Iphan em 2021."},
+    {"tipo": "conteudo", "numero": "07", "ponto": "Lago de *presente*", "texto": "O Lago Igapó foi inaugurado em 10 de dezembro de 1959, na festa dos 25 anos da cidade. Nos anos 1970, Burle Marx fez um projeto para a área."},
+    {"tipo": "conteudo", "numero": "08", "ponto": "Palco desde *1968*", "texto": "O FILO nasceu como festival universitário, no meio da ditadura. Em 1990 virou internacional e já trouxe artistas dos cinco continentes."},
+    {"tipo": "fechamento", "titulo": "Manda pra um pé-vermelho!", "pergunta": "qual cidade vem na próxima Cidade da Semana?"}
+  ]
+}

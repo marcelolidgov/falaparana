@@ -29,7 +29,8 @@ Regras: verificar fonte antes de escrever; marcar `[x]` quando virar JSON em `co
 - [x] Prudentópolis → `2026-11-24_prudentopolis.json` (artes prontas; publicação bloqueada: sem token/rede/repo de mídia)
 - [x] Castro → `2026-12-01_castro.json` (artes prontas; publicação bloqueada: sem token/rede/repo de mídia)
 - [x] Lapa → `2026-12-08_lapa.json` (artes prontas; publicação bloqueada: sem token/rede/repo de mídia)
-- [ ] Foz do Iguaçu · [ ] Maringá · [ ] Londrina
+- [x] Londrina → `2026-12-15_londrina.json` (artes prontas; publicação bloqueada: sem token/rede/repo de mídia)
+- [ ] Foz do Iguaçu · [ ] Maringá
 - [ ] Guarapuava · [ ] Ponta Grossa · [ ] Cascavel · [ ] União da Vitória · [ ] Antonina · [ ] Tibagi
 
 ## Cultura / natureza — automática
