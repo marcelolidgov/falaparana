@@ -177,7 +177,8 @@ def capa(s, W, H, **_):
         if sub:
             bloco(d, sub, lambda t: IN(t, "Medium"), M, y + 50, W - 2 * M, 110,
                   "#D5DDD8", tam_max=40, tam_min=30, entrelinha=1.35, track_em=0)
-    seta_arraste(d, M, H - M - 10, BRANCO)
+    if s.get("arraste", True):  # "arraste": false nas capas de reel
+        seta_arraste(d, M, H - M - 10, BRANCO)
     return p
 
 
@@ -200,7 +201,8 @@ def conteudo(s, W, H, idx=0, total=0, **_):
         y = bloco(d, s["ponto"].upper(), AB, M, 470, W - 2 * M, 330, CARVAO, cor_dest=VERDE, tam_max=76, tam_min=44)
         if s.get("texto"):
             bloco(d, s["texto"], lambda t: IN(t, "Medium"), M, y + 50, W - 2 * M, H - y - 50 - 200,
-                  CINZA_TXT, cor_dest=VERDE, tam_max=46, tam_min=30, entrelinha=1.4, track_em=0)
+                  CINZA_TXT, cor_dest=VERDE, tam_max=s.get("corpo", 46),  # "corpo": texto maior p/ reel
+                  tam_min=30, entrelinha=1.4, track_em=0)
     rodape(p, d, LOCK_CLARO, f"{idx + 1}/{total}", CARVAO)
     return p
 

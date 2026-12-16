@@ -30,5 +30,6 @@ if [ -n "$TRILHA" ]; then
 fi
 ffmpeg -hide_banner -loglevel error -y "${INPUTS[@]}" -filter_complex "$FILT" -map "[$PREV]" "${AUD[@]}" \
   -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -r $FR -movflags +faststart "$OUT"
-cp "${SLIDES[0]}" "$SRC/capa-reel.jpg"
+# capa 9:16 (o card 4:5 fica inteiro no corte 3:4 da grade do perfil)
+ffmpeg -hide_banner -loglevel error -y -i "$OUT" -frames:v 1 -q:v 2 "$SRC/capa-reel.jpg"
 echo "ok -> $OUT ($(ffprobe -v error -show_entries format=duration -of csv=p=0 "$OUT")s)"
