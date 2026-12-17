@@ -1,0 +1,92 @@
+{
+  "slug": "2026-12-17_povos-que-formaram-o-parana",
+  "data_publicacao": "2026-12-17T11:30:00-03:00",
+  "editoria": "historia",
+  "formato": "carrossel",
+  "status": "pronto",
+  "objetivo": "compartilhamentos ('manda no grupo da família') e comentários (origem do sobrenome e cidade); série Você sabia?, esquenta para o aniversário do Paraná (19/12)",
+  "fontes": [
+    "https://www.curitiba.pr.gov.br/conteudo/historia-imigracao/208",
+    "https://biblioteca.ibge.gov.br/visualizacao/dtb/parana/rionegro.pdf",
+    "https://www.administracao.pr.gov.br/sites/default/arquivos_restritos/files/documento/2023-04/09.2.pdf",
+    "https://www.viajeparana.com/print/pdf/node/11482",
+    "https://www.scielo.br/j/eh/a/Bf5C3hdLz7H3BZKbfJG8zPF/",
+    "https://www.curitiba.pr.gov.br/noticias/imigracao-polonesa-em-curitiba-completa-150-anos-em-2021/57288",
+    "https://www.parana.pr.gov.br/aen/Noticia/Piana-e-homenageado-na-celebracao-dos-150-anos-da-imigracao-italiana-no-Brasil",
+    "https://www.aacademica.org/elaine.catia.falcade.maschio/2.pdf",
+    "https://arquivo2011.aen.pr.gov.br/sites/default/arquivos_restritos/files/documento/migrados/0612_ucra_770_nia_e1.doc",
+    "https://arquivo2011.aen.pr.gov.br/sites/default/arquivos_restritos/files/documento/migrados/0104holanda_e.doc",
+    "https://www.gazetadopovo.com.br/vida-e-cidadania/cacatu-no-litoral-foi-a-primeira-colonia-de-japoneses-no-estado-8fu9u4di0f9een4zez0b8uygk",
+    "https://www.gazetadopovo.com.br/vida-e-cidadania/103-anos-da-presenca-japonesa-no-parana-eqewcdr7d1936of4gqb648vlg",
+    "https://www.parana.pr.gov.br/aen/Noticia/Lacos-historicos-governador-destaca-parceria-do-Parana-com-Japao-em-visita-da-princesa"
+  ],
+  "legenda": "De onde veio a sua família? 🌲\n\nA história da imigração no Paraná passa por mais de cem colônias, fundadas entre 1829 e 1911. Mas ela não começa do zero: indígenas, portugueses, espanhóis e africanos escravizados já estavam aqui.\n\nDepois vieram:\n🔸 1829: alemães, em Rio Negro\n🔸 1871: poloneses, no Pilarzinho, em Curitiba\n🔸 1875: italianos, no litoral\n🔸 1891: ucranianos, no Centro-Sul\n🔸 Início do século 20: sírios e libaneses, no comércio\n🔸 1911: holandeses, em Carambeí\n🔸 1917: japoneses, na Colônia Cacatu, em Antonina\n\nAs datas marcam os primeiros grupos ou colônias de cada povo no estado. E os números de descendentes são estimativas divulgadas pelo Governo do Paraná e pela Prefeitura de Curitiba.\n\nFaltou o seu povo? Conta aqui que ele entra na parte 2.\n\nArrasta pro lado 👉, salva e manda no grupo da família.\n\nQual é o seu sobrenome e de que cidade você é? 👇",
+  "hashtags": [
+    "#imigracao",
+    "#historiadoparana",
+    "#parana",
+    "#genealogia",
+    "#falaparana"
+  ],
+  "slides": [
+    {
+      "tipo": "capa",
+      "etiqueta": "Você sabia?",
+      "titulo": "De onde veio a *sua família?*",
+      "subtitulo": "Os povos que formaram o Paraná, de 1829 a 1917. E quem já estava aqui antes."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "01",
+      "ponto": "Antes de *todos*",
+      "texto": "Muito antes das colônias, o Paraná já era terra indígena. Vieram portugueses e espanhóis. E africanos escravizados, que trabalharam à força ao longo dos ciclos econômicos do estado."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "02",
+      "ponto": "1829: *alemães*",
+      "texto": "A colônia alemã de Rio Negro, na divisa com Santa Catarina, é de 1829. Dali até 1911, mais de cem colônias de imigrantes nasceram no Paraná."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "03",
+      "ponto": "1871: *poloneses*",
+      "texto": "Um grupo de 32 famílias trocou Santa Catarina por Curitiba e criou a colônia do Pilarzinho. Hoje são cerca de 1,2 milhão de descendentes no estado, segundo a Prefeitura de Curitiba."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "04",
+      "ponto": "1875: *italianos*",
+      "texto": "Começaram no litoral, na Colônia Alexandra. Muitos subiram a serra e, em 1878, surgiu Santa Felicidade. O Paraná tem cerca de 3,7 milhões de descendentes de italianos."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "05",
+      "ponto": "1891: *ucranianos*",
+      "texto": "Foram para o Centro-Sul, e Prudentópolis virou o grande reduto. Dos cerca de 650 mil descendentes de ucranianos no Brasil, perto de 500 mil vivem no Paraná."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "06",
+      "ponto": "*Sírios e libaneses*",
+      "texto": "Chegaram no início do século 20 e viveram do comércio de roupas, sapatos e tecidos. Os primeiros iam em lombo de burro até as colônias distantes, vendendo de porta em porta."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "07",
+      "ponto": "1911: *holandeses*",
+      "texto": "As primeiras famílias se instalaram em Carambeí, nos Campos Gerais. Em 1925, os imigrantes fundaram a cooperativa Batavo. O leite da região tem muito dessa história."
+    },
+    {
+      "tipo": "conteudo",
+      "numero": "08",
+      "ponto": "1917: *japoneses*",
+      "texto": "A primeira colônia foi Cacatu, em Antonina. A partir de 1930, o Norte do estado virou o destino principal. O Paraná tem a segunda maior comunidade nipo-brasileira do país."
+    },
+    {
+      "tipo": "fechamento",
+      "titulo": "E a sua família?",
+      "pergunta": "qual é o seu sobrenome e a sua cidade?"
+    }
+  ]
+}
